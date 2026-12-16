@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/adhkar_item.dart';
 import '../providers/app_provider.dart';
+import '../services/data_service.dart';
 import '../widgets/star_watermark.dart';
 
 class AdhkarDetailScreen extends StatefulWidget {
